@@ -1,110 +1,110 @@
-## 🔒 SOC Analyst | Threat Hunting | Security Operations
+# Stella Barbarella
 
-Cybersecurity professional with experience in SOC monitoring, SIEM analysis, incident response and threat hunting.
+## AI Engineering | DevSecOps | Cybersecurity
 
-Building secure systems, operational platforms and digital infrastructure through cybersecurity, automation and resilience.
+Founder and Developer of HelpChain.
 
-🇫🇷 Based in Paris Region, France
+IT and cybersecurity professional combining enterprise IT experience,
+SOC operations, AI-assisted software development, secure SaaS
+architecture and security automation.
 
-💼 Open to SOC Analyst, Cybersecurity Analyst and Security Operations opportunities.
+Based in Paris Region, France.
 
----
-
-## 🏗️ Founder & Builder
-
-* HelpChain.live
-* BlackSeaConnect.com
-* Multiple Cybersecurity Demonstration Platforms
+Open to AI Engineering, DevSecOps, Software Development
+and Cybersecurity opportunities.
 
 ---
 
-## 🌍 Professional Platforms
+## Technical Expertise
 
-### 🌐 Portfolio Website
+### AI Engineering
+- AI-assisted software development
+- AI Coding Agents
+- Workflow automation
+- Human-in-the-loop validation
+- Code review and quality assurance
 
-https://stellabarbarella.com
+### DevSecOps & CI/CD
+- Git and GitHub Actions
+- Docker
+- CodeQL, Bandit and Trivy
+- Pytest and Playwright
+- Security gates and deployment validation
 
-### 🛡️ Cybersecurity Portfolio
+### Backend & SaaS
+- Python, Flask and SQLAlchemy
+- PostgreSQL and Neon
+- Render cloud hosting
+- Multi-tenant architecture
+- MFA, RBAC and tenant isolation
+- Backup and restoration testing
 
-https://stellababy2004.github.io/stella-cybersecurity-portfolio/
-
-### 🤝 HelpChain Platform
-
-https://helpchain.live
-
-### 🌊 BlackSeaConnect
-
-https://blackseaconnect.com
-
-### 💼 LinkedIn
-
-https://www.linkedin.com/in/stella-s-95ba5683/
-
----
-
-## 🏗️ Founder Projects
-
-### 🤝 HelpChain.live
-
-Digital coordination infrastructure designed for associations, professionals and operational teams.
-
-#### Technologies
-
-* Flask
-* PostgreSQL
-* SQLAlchemy
-* AWS
-* GitHub Actions
-* Cloud Infrastructure
-
-🔗 https://helpchain.live
+### Cybersecurity
+- SOC Operations
+- SIEM and EDR/XDR
+- Threat Hunting
+- Incident Response
+- Threat Intelligence
+- Security Automation
+- MITRE ATT&CK, ISO 27001, NIST and GDPR
 
 ---
 
-### 🌊 BlackSeaConnect
+## Founder & Builder
 
-Luxury property operations and guest experience platform for Black Sea destinations.
+### HelpChain
 
-#### Technologies
+Secure SaaS platform for operational coordination across
+organizations, associations and professional teams.
 
-* Flask
-* Python
-* Cloud Hosting
-* Automation Workflows
-* Property Operations Dashboards
+- Multi-tenant architecture
+- Secure authentication and access control
+- Automated testing and security scanning
+- Multilingual platform
+- Operational dashboards
+- Backup and disaster recovery testing
 
-🔗 https://blackseaconnect.com
+[Discover HelpChain](https://helpchain.live)
 
----
+### BlackSeaConnect
 
-## 📞 Professional Contact
+Property operations and guest experience platform
+for Black Sea destinations.
 
-📧 Email
-[stiliana.stoyanova@orange.fr](mailto:stiliana.stoyanova@orange.fr)
+- Python and Flask
+- Cloud hosting
+- Workflow automation
+- Property operations dashboards
 
-💼 LinkedIn
-https://www.linkedin.com/in/stella-s-95ba5683/
+[Discover BlackSeaConnect](https://blackseaconnect.com)
 
-🌐 Portfolio
-https://stellabarbarella.com
+### Cybersecurity Portfolio
 
-🤝 HelpChain
-https://helpchain.live
+Cybersecurity demonstrations and practical security projects.
 
----
-
-### 🚀 Professional Focus
-
-* Security Operations (SOC)
-* Threat Hunting
-* SIEM Analysis
-* Incident Response
-* Threat Intelligence
-* Security Automation
-* Flask Development
-* Cloud Infrastructure
-* Digital Platform Architecture
+[Explore my portfolio](https://stellabarbarella.com)
 
 ---
 
-> Building secure systems through monitoring, threat detection, operational resilience and digital innovation.
+## Education & Recognition
+
+- ESCP Business School - Entrepreneurship Certificate (2026)
+- Les Talentes - Digitalent Laureate (2026)
+- SOC Analyst Training (2024-2025)
+- Systems and Network Administration - GRETA (2014)
+- Bac+4 in Computer Science (2007)
+
+---
+
+## Professional Links
+
+- [Portfolio](https://stellabarbarella.com)
+- [Online CV](https://stellabarbarella.com/cv.html)
+- [LinkedIn](https://www.linkedin.com/in/stella-s-95ba5683/)
+- [HelpChain](https://helpchain.live)
+- [BlackSeaConnect](https://blackseaconnect.com)
+- [Email](mailto:stiliana.stoyanova@orange.fr)
+
+---
+
+> Building secure, intelligent and resilient digital systems.
