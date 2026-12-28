@@ -15,6 +15,22 @@ and Cybersecurity opportunities.
 
 ---
 
+## Featured Security Project — HelpChain SOC Cloud v1.24
+
+Cloud-based security monitoring and detection engineering for two HelpChain services.
+
+- Python and GitHub Actions: scheduled, read-only log collection with pagination and bounded requests.
+- Rule-based detection, deduplication and persistent state; aggregated historical reporting.
+- Cloud acceptance (27 Dec 2026): 2/2 verified reporting records; 7/7 chart-history regression tests passed.
+- Scheduled execution (28 Dec 2026): observe and chart-history jobs passed; acceptance and chart-regression jobs were skipped.
+- Observe-only operation; real alerts disabled. Six-hour configured interval, not real-time SIEM or guaranteed continuous coverage.
+
+[View the public case study, architecture, evidence and synthetic demo](https://stellabarbarella.com/soc-cloud.html)
+
+Implementation and operational evidence remain private; the public demo uses synthetic data.
+
+---
+
 ## Technical Expertise
 
 ### AI Engineering
